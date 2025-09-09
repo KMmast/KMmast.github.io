@@ -508,4 +508,155 @@ span {
     border-bottom: 3px solid transparent;
     text-align: justify;
   }
- 
+
+  table, th, td {
+    border: 1px solid white;
+    border-collapse: collapse;
+    padding: 10px;
+    text-align: center;
+  }
+
+  /* blog section code*/
+
+#blog {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  border-top: 1px solid var(--main-color);
+  border-bottom: 1px solid var(--main-color);
+}
+
+.blog-heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.blog-heading span {
+  color: #fcf8bd;
+}
+
+.blog-heading h3 {
+  font-size: 4rem;
+  color: #fcf8bd;
+  font-weight: 600;
+}
+
+.blog-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0px;
+  flex-wrap: wrap;
+}
+
+.blog-box {
+  width: 350px;
+  background-color: #fcf8bd;
+  border: 1px solid black;
+  margin: 20px 20px;
+
+}
+
+.blog-img {
+  width: 100%;
+  height: auto;
+}
+
+.blog-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.blog-text {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-text span {
+  color: black;
+  font-size: 0.9rem;
+}
+
+.blog-text .blog-title {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: black;
+}
+
+.blog-text p {
+  color: black;
+  font-size: 0.9rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 20px 0px;
+}
+
+.blog-text a {
+  color: black;
+}
+
+.blog-text a:hover {
+  color: var(--main-bg-color);
+  transition: all ease 0.3s;
+}
+
+
+@media(max-width:1250px) {
+
+  .blog-box {
+    width: 300px;
+  }
+}
+
+@media(max-width:1100px) {
+  .blog-box {
+    width: 70%;
+  }
+}
+
+@media(max-width:550px) {
+
+  .blog-box {
+    margin: 20px 10px;
+    width: 100%;
+  }
+
+  #blog {
+    padding: 20px;
+  }
+}
+
+.blog-back-button {
+  display: block !important;
+  background: yellow !important;
+  color: black !important;
+  position: relative !important;
+  z-index: 9999 !important;
+  padding: 2rem !important;
+
+}
+
+.blog-back-button {
+  margin-top: 120px;
+  /* hoogte van je header, pas aan indien nodig */
+  margin-left: 20px;
+  background: none;
+  padding: 0;
+}
+
+.blog-back-button button {
+  padding: 8px 16px;
+  font-size: 1rem;
+}
