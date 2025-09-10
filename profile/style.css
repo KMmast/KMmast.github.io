@@ -815,3 +815,45 @@ img.bordered-img-reversed {
     border-top-left-radius: 90px;
     border-bottom-right-radius: 90px;
 }
+
+/* blog section code*/
+
+.blogbox-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+  margin-top: 10px;
+
+}
+
+.blog-card {
+  background-color: #fcf8bd;
+  border-left: 5px solid var(--main-color);
+  padding: 20px;
+  box-shadow: 0 2px 5px var(--main-color);
+  min-height: 100px;
+
+}
+
+.blog-card h2 {
+
+  color: black;
+  font-size: 2rem;
+}
+
+.blog-card p {
+
+  color: black;
+  font-size: 1.5rem;
+}
+
+.bloxbox-title {
+  font-size: 60px;
+  font-weight: bold;
+  color: black;
+  text-align: center;
+  margin-top: 50px;
+
+}
