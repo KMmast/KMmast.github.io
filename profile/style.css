@@ -347,6 +347,10 @@ section .title span::after {
     width: 55%;
 }
 
+.fnt {
+    font-size: 15px;
+}
+
 section .topic {
     color: white;
     font-size: 25px;
@@ -413,7 +417,7 @@ section .topic {
 }
 
 .skills-details .boxes .topic {
-    font-size: 20px;
+    font-size: 25px;
     color: #fcf8bd;
 }
 
