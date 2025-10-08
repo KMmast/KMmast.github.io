@@ -1,3 +1,10 @@
+
+
+/*I'm so sorry to whoever has to read this css file.*/
+/*It's bad. Really bad.*/
+/*It works! But it's bad.*/
+
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
 
 * {
@@ -614,7 +621,7 @@ td {
 
 .progress-bar2 {
     height: 30px;
-    width: 100%;
+    width: 75%;
     background: linear-gradient(90deg, #fcf8bd, #fcf8bd);
     text-align: center;
     line-height: 30px;
@@ -860,4 +867,23 @@ img.bordered-img-reversed {
   text-align: center;
   margin-top: 50px;
 
+}
+
+footer{
+    background: #fcf8bd;
+    padding: 15px 0;
+    text-align: center;
+    font-family:'Poppins', sans-serif;
+}
+footer .text span{
+    font-size: 17px;
+    font-weight: 400;
+    color:#000000;
+}
+footer .text span a{
+    color: #000000;
+    font-weight: 500;
+}
+footer .text span a:hover{
+    text-decoration: underline;
 }
