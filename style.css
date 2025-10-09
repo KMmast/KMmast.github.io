@@ -437,7 +437,7 @@ section .topic {
 
 .hobbies .boxes {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: wrap; /*flexbox*/
     justify-content: space-between;
 }
 
